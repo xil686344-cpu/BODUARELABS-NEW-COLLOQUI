@@ -4,6 +4,8 @@
 
 ![Colloqui: questions in, hired answers out](docs/screenshot-colloqui-en.png)
 
+![Colloqui demo: mock, answer, self-rate, report — step by step](docs/demo-colloqui-en.gif)
+
 Web app, your **local job-interview simulator**: pick a role and a category, answer aloud with a 120s timer, recording and transcript, rate yourself with stars, get a final report to review. Add your own questions in any language. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
