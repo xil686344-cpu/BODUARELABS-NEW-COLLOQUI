@@ -4,6 +4,8 @@
 
 ![Colloqui : questions dedans, réponses embauchées dehors](docs/screenshot-colloqui-fr.png)
 
+![Démo Colloqui : simulez, répondez, auto-notez, rapport — pas à pas](docs/demo-colloqui-fr.gif)
+
 Web app, votre **simulateur d’entretiens local** : choisissez poste et catégorie, répondez à voix haute avec chrono 120s, enregistrement et transcription, notez-vous avec des étoiles, lisez le rapport final. Ajoutez vos questions dans toute langue. Toutes les données restent sur votre appareil. Fonctionne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
