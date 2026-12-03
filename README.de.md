@@ -4,6 +4,8 @@
 
 ![Colloqui: Fragen rein, eingestellte Antworten raus](docs/screenshot-colloqui-de.png)
 
+![Colloqui-Demo: üben, antworten, bewerten, Bericht — Schritt für Schritt](docs/demo-colloqui-de.gif)
+
 Web-App, dein **lokaler Bewerbungs-Simulator**: Stelle und Kategorie wählen, laut mit 120s-Zähler antworten, Aufnahme und Transkript, Sterne geben, Abschlussbericht lesen. Füge eigene Fragen in jeder Sprache hinzu. Alle Daten bleiben auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
