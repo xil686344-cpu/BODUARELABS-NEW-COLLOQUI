@@ -4,6 +4,8 @@
 
 ![Colloqui: preguntas dentro, respuestas contratadas fuera](docs/screenshot-colloqui-es.png)
 
+![Demo Colloqui: simula, responde, autovalora, informe — paso a paso](docs/demo-colloqui-es.gif)
+
 Web app, tu **simulador de entrevistas local**: elige puesto y categoría, responde en voz alta con cronómetro 120s, grabación y transcripción, ponte estrellas, lee el informe final. Añade tus preguntas en cualquier idioma. Todos los datos quedan en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
