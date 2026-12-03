@@ -4,6 +4,8 @@
 
 ![Colloqui: domande dentro, risposte assunte fuori](docs/screenshot-colloqui-it.png)
 
+![Demo Colloqui: simula, rispondi, autovaluta, report — passo passo](docs/demo-colloqui-it.gif)
+
 Web app, il tuo **simulatore di colloqui locale**: scegli ruolo e categoria, rispondi a voce col timer 120s, registrazione e trascrizione, datti le stelle, leggi il report finale. Aggiungi le tue domande in qualsiasi lingua. Tutti i dati restano sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
